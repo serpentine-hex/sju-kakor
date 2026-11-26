@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="utf-8">
+        <title>Sju sorters kakor</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <!--Information om sidan och sidans navigation ligger i ett <header> element och <h1> används för att skapa sidans titel. 
+            <header> elementet får ett id som kan länkas till i sidans <footer>.-->
+        <header id="topp">
+            <h1>Sju sorters kakor!</h1>
+            <!--Navigationen ligger i ett <nav> element och <ul> används för att skapa en oordnad lista.
+                Varje <li> representerar ett recept och <a> används för att skapa en klickbar länk till respektive recept.-->
+            <nav>
+                <ul>
+                    <li class="nav-item"><a href="#traditionen">Bakom Traditionen</a></li>
+                    <li class="nav-item"><a href="#drommar">Drömmar</a></li>
+                    <li class="nav-item"><a href="#finska-pinnar">Finska Pinnar</a></li>
+                    <li class="nav-item"><a href="#hallongrottor">Hallongrottor</a></li>
+                    <li class="nav-item"><a href="#kolasnittar">Kolasnittar</a></li>
+                    <li class="nav-item"><a href="#schackrutor">Schackrutor</a></li>
+                    <li class="nav-item"><a href="#havrekakor">Havrekakor</a></li>
+                    <li class="nav-item"><a href="#mandelmusslor">Mandelmusslor</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!--Huvudinnehållet ligger i ett <main> element.-->
+        <main>
+            <!--Ett <section> element används för att innehållet är beroende på sidan och kan inte spridas utanför den.
+                <section> elementet får ett id som kan länkas till i navigationen.-->
+            <section id="traditionen">
+                <h2>Bakom Traditionen</h2>
+                <!--Elementet <figure> används för att skapa en bild med en bildtext.
+                Inuti <figure> placeras <img> för att skapa en bild och alt attributet används för att beskriva bilden.
+                Därefter följer <figcaption> för att skapa en bildtext samt ange bildkällan.
+                Samtliga bilder/<figure> element på webbsidan kommer att följa denna strukturen och kommer därför inte beskrivas lika utförligt framöver.-->
+                <figure>
+                    <img src="images/ingredients-index.jpg" alt="Mjöl, ägg, smör, en handduk och en brödkavel på en bänk" width="600" height="450">
+                    <figcaption>Ingredienser och utrustning för bakning. Källa: Unsplash</figcaption>
+                </figure>
+                <!--2 <p> element används för att de olika texterna handlar om olika saker.-->
+                <p>Att bjuda på sju sorters kakor är en klassisk svensk fikatradition och syftar på det minsta antalet kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla.
+                Tanken är att erbjuda ett varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga, kryddiga och fruktiga kakor.
+                Utöver småkakorna serveras även vetebröd och tårta.
+                Traditionen förknippas ofta med kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan 1800-talet.</p>
+                <p>På den här sidan finns recept på sju småkakor att prova på!</p>
+            </section>
+            <!--<article> elementet används för att receptet är oberoende och avsett för spridning.
+                Artikeln utmärks av ett id för att kunna länka till den i navigationen.-->
+            <article id="drommar">
+                <!--Ett <header> element används för att förmedla en rubrik och en kort beskrivning av receptet.
+                    <h2> används för att varje artikels rubrik är de näst viktigaste rubrikerna på sidan.
+                    Två <p> används för att skapa en kort beskrivning av receptet och för att förmedla ungefär hur många kakor receptet producerar.
+                    Samtliga <headers> i ett <article> element kommer att följa denna strukturen och kommer därför inte beskrivas lika utförligt framöver.-->
+                <header>
+                    <h2>Drömmar</h2>
+                    <p>Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. Hjorthornssalt gör att kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p>
+                    <p>ca 40-45 kakor</p>
+                </header>
+                <!--Se föregående <figure> element för kommentar-->
+                <figure>
+                    <img src="images/drommar.jpg" alt="Drömmar på bakplåtspapper" width="600" height="450">
+                    <figcaption>Drömmar på bakplåtspapper. Källa: Pexels</figcaption>
+                </figure>
+                <section>
+                <!--Ett <h3> används för att ingredienslistan ska ha en rubrik.
+                    Listan märks med ett <ul> element då ordningen inte har någon betydelse.
+                    <li> används för märka ut varje unikt listobjekt.
+                    Samtliga ingredienslistor kommer att följa denna strukturen och kommer därför inte beskrivas lika utförligt framöver.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                        <li>100 g smör</li>
+                        <li>3 dl strösocker</li>
+                        <li>1 dl rapsolja</li>
+                        <li>2 tsk vaniljsocker</li>
+                        <li>1 tsk hjorthornssalt</li>
+                        <li>4 dl vetemjöl</li>
+                    </ul>
+                    <!--Ett <he> element används för att instruktionerna ska ha en rubrik.
+                        Ingredienslistan märks med ett <ol> element då ordningen har betydelse.
+                        <li> används för märka ut varje unikt listobjekt.
+                        Samtliga instruktioner kommer att följa denna strukturen och kommer därför inte beskrivas lika utförligt framöver.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 150 °C.</li>
+                        <li>Rör smör och socker mjukt.</li>
+                        <li>Tillsätt oljan, lite i taget, under vispning.</li>
+                        <li>Blanda vaniljsocker och hjorthornssalt med lite av mjölet och rör ned blandningen i smeten. Tillsätt sedan resten av mjölet.</li>
+                        <li>Rulla små bollar av degen och lägg dem på plåtar med bakplåtspapper.</li>
+                        <li>Grädda mitt i ugnen i cirka 15-20 minuter och låt kallna på plåten.</li>
+                    </ol>
+                </section>
+            </article>
+            <!--Se föregående <article> element för kommentarer.-->
+            <article id="finska-pinnar">
+               <!--Se föregående <header> i ett <article> element för kommentarer.-->
+               <header>
+                    <h2>Finska Pinnar</h2>
+                    <p>Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. Trots namnet är de en välkänd klassiker på svenska kakfat.</p>
+                    <p>ca 60 kakor</p>
+                </header>
+                <!--Se föregående <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/almonds.jpg" alt="Mandlar i en vit skål" width="600" height="400">
+                    <figcaption>Mandlar i en vit skål. Källa: Pexels</figcaption>
+                </figure>
+                <section>
+                    <!--Se föregående Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                        <li>200 g smör</li>
+                        <li>1 dl strösocker</li>
+                        <li>4,5 dl vetemjöl</li>
+                        <li>1 tsk vaniljsocker</li>
+                        <li>1 dl mandelmjöl</li>
+                        <li>6 bittermandlar eller 5 droppar bittermandelarom</li>
+                    </ul>
+                    <!--Ett nytt <p> element används för att förmedla att uppkommande ingredienser tillhör underrubriken "Garnering".-->
+                    <h3>Garnering</h3>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <ul>
+                        <li>1 äggvita</li>
+                        <li>1 dl hackad sötmandel</li>
+                        <li>2 msk pärlsocker</li>
+                    </ul>
+                    <!--Se föregående Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Skålla, skala och mal bittermandel i en mandelkvarn. Blanda mandel, mjöl och socker och arbeta ihop med tärnat smör till en deg. Låt vila i kylskåp ca 30 minuter.</li>
+                        <li>Sätt ugnen på 175 °C.</li>
+                        <li>Dela degen i 8 delar och rulla varje del till en 30 cm lång längd.</li>
+                        <li>Lägg längderna på en plåt med bakplåtspapper.</li>
+                        <li>Vispa upp äggvitan lätt och pensla längderna.</li>
+                        <li>Strö över hackad mandel och pärlsocker och dela längderna i ca 4 cm långa bitar. Sära bitarna lite så att de inte fastnar i varandra.</li>
+                        <li>Grädda mitt i ugnen i ca 10-12 minuter.</li>
+                    </ol>
+                </section>
+                    <!--Ett <footer> element används för att förmedla var delar av receptet i det här <article> elementet kommer ifrån.
+                    I <footer> elementet används en <p> för att skapa ett stycke text där källorna för de kompletteranderecepten framgår.
+                    Ett <a> element används för att skapa en klickbar länk till ett av de kompletterande receptens källa.-->
+                <footer>
+                    <p>Receptet på finska pinnar har kompletterats med recept från <a href="https://www.ica.se/recept/finska-pinnar-722072/" target="_blank">Ica.se</a> samt den Rutiga Kokboken (Ica Bokförlag).</p>
+                </footer>
+            </article>
+            <!--Se tidigare <article> element för kommentarer.-->
+            <article id="hallongrottor">
+                <!--Se tidigare <header> i ett <article> element för kommentarer.-->
+                <header>
+                    <h2>Hallongrottor</h2>
+                    <p>Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. De är både enkla att baka och uppskattade på kakfatet.</p>
+                    <p>ca 20-24 kakor</p>
+                </header>
+                <!--Se tidigare <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/hallongrottor.jpg" alt="Hallongrottor på ett kakfat" width="600" height="600">
+                    <figcaption>Hallongrottor på ett kakfat. Bilden genererades med ChatGPT.</figcaption>
+                </figure>
+                <section>
+                <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                      <li>200 g smör eller margarin</li>
+                      <li>1 dl strösocker</li>
+                      <li>2 tsk vaniljsocker</li>
+                      <li>4,5 dl vetemjöl</li>
+                      <li>1 tsk bakpulver</li>
+                      <li>1 dl fast hallonsylt</li>
+                    </ul>
+                    <!--Se tidigare Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 200 °C.</li>
+                        <li>Arbeta snabbt ihop smör, socker, vaniljsocker, vetemjöl och bakpulver till en deg. Gärna i matberedare.</li>
+                        <li>Rulla degen till små bollar och lägg dem i små kakformar ca 5 cm i diameter.</li>
+                        <li>Gör en grop i varje kaka med ett finger eller skaftet på en sked.</li>
+                        <li>Fyll groparna med hallonsylt.</li>
+                        <li>Grädda i cirka 12-15 minuter och låt sedan svalna på galler.</li>
+                    </ol>
+                </section>
+            </article>
+            <!--Se tidigare <article> element för kommentarer.-->
+            <article id="kolasnittar">
+                <!--Se tidigare <header> i ett <article> element för kommentarer.-->
+                <header>
+                <h2>Kolasnittar</h2>
+                    <p>Kolasnittar är avlånga lite sega småkakor med smak av sirap och vanilj. De skärs i sneda bitar direkt när de kommer ut ur ugnen.</p>
+                    <p>ca 20 kakor</p>
+                </header>
+                <!--Se tidigare <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/kolasnittar.jpg" alt="Kolasnittar på ett kakfat" width="600" height="400">
+                    <figcaption>Kolasnittar på ett kakfat. Bilden genererades med ChatGPT.</figcaption>
+                </figure>
+                <section>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                        <li>100 g smör</li>
+                        <li>1 dl strösocker</li>
+                        <li>2 msk mörk sirap</li>
+                        <li>2,5 dl vetemjöl</li>
+                        <li>1 tsk bakpulver</li>
+                        <li>1 tsk vaniljsocker</li>
+                    </ul>
+                    <!--Se tidigare Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 175 °C.</li>
+                        <li>Rör smör, socker och sirap mjukt.</li>
+                        <li>Blanda vetemjöl, bakpulver och vaniljsocker. Arbeta sedan ihop med smörsmeten till en deg.</li>
+                        <li>Dela degen i två delar och rulla dem till längder ca 40 cm långa.</li>
+                        <li>Lägg längderna på en plåt med bakplåtspapper och platta till dem.</li>
+                        <li>Grädda mitt i ugnen i cirka 12 minuter.</li>
+                        <li>Låt kakorna svalna något och skär längderna i sneda bitar medan de fortfarande är varma.</li>
+                    </ol>
+                </section>
+            </article>
+            <!--Se tidigare <article> element för kommentarer.-->
+            <article id="schackrutor">
+                <!--Se tidigare <header> i ett <article> element för kommentarer.-->
+                <header>
+                    <h2>Schackrutor</h2>
+                    <p>Schackrutor är klassiska småkakor med ett dekorativt rutmönster av ljus och chokladsmakande mördeg. Kakorna blir spröda och ser mycket läckra ut på kakfatet. De imponerar med sitt utseende men är väldigt enkla att baka.</p>
+                    <p>ca 50 kakor</p>
+                </header>
+                <!--Se tidigare <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/schackrutor.jpg" alt="Mörk deg som bearbetas" width="600" height="400">
+                    <figcaption>Mörk deg som bearbetas. Källa: Pexels</figcaption>
+                </figure>
+                <section>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                        <ul>
+                        <li>200 g osaltat smör</li>
+                        <li>1 dl strösocker</li>
+                        <li>4,5 dl vetemjöl</li>
+                        <li>Ljus deg: 2 tsk vaniljsocker</li>
+                        <li>Mörk deg: 2 msk kakao</li>
+                    </ul>
+                    <!--Se tidigare Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Ta fram smöret så att det hinner bli rumsvarmt.</li>
+                        <li>Vispa ihop smör och socker till en jämn smet.</li>
+                        <li>Tillsätt vetemjöl, lite i taget, och fortsätt röra till det blir stora smulor.</li>
+                        <li>Dela degen i två lika stora delar.</li>
+                        <li>Arbeta in kakaon i den ena delen och vaniljsocker i den andra så att du får en ljus och en mörk deg.</li>
+                        <li>Dela dem degarna i två delar så att du får två ljusa och två mörka delar.</li>
+                        <li>Rulla ut till längder och tryck till dem mot bakbordet så längderna får platta kanter. Lägg dem tätt ihop, med två ovanpå de andra så att de bildar ett litet schackmönster.</li>
+                        <li>Låt vila i kylen 1-2 timmar.</li>
+                        <li>Sätt ugnen på 200 °C.</li>
+                        <li>Ta fram längden och skär ca 3-4 mm tjocka skivor.</li>
+                        <li>Lägg kakorna på en plåt med bakplåtspapper och grädda mitt i ugnen i ca 8-10 minuter.</li>
+                    </ol>
+                </section>
+            </article>
+            <!--Se tidigare <article> element för kommentarer.-->
+            <article id="havrekakor">
+                <!--Se tidigare <header> i ett <article> element för kommentarer.-->
+                <header>
+                    <h2>Havrekakor</h2>
+                    <p>Enkla att baka är havrekakorna som blir perfekt söta, krispiga och lite, lite sega inuti. Rör ihop alla ingredienser, gärna med en elvisp, så krossas havregrynen lite. Snabbt och enkelt bakar du därmed de godaste havrekakorna att bjuda på.</p>
+                    <p>ca 32 kakor</p>
+                </header>
+                <!--Se tidigare <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/havrekakor.jpg" alt="Havrekakor, tyg och blommor mot vit bakgrund" width="600" height="460">
+                    <figcaption>Havrekakor med tyg och blommor. Källa: Pexels</figcaption>
+                </figure>
+                <section>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                        <li>175 g rumsvarmt smör</li>
+                        <li>4 dl havregryn</li>
+                        <li>2 dl strösocker</li>
+                        <li>2 dl vetemjöl</li>
+                        <li>2 tsk bakpulver</li>
+                    </ul>
+                    <!--Se tidigare Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 200 °C</li>
+                        <li>Häll smör, havregryn och socker i en bunke. Vispa snabbt ihop med en elvisp.</li>
+                        <li>Rör ihop mjöl och bakpulver och vänd ner i bunken med havregrynen och blanda. Arbeta ihop till en fast deg med händerna.</li>
+                        <li>Forma små bollar av degen och lägg på två plåtar med bakplåtspapper.</li>
+                        <li>Sätt in plåtarna, i omgångar, i mitten av ugnen ca 10-12 minuter.</li>
+                        <li>Låt kakorna svalna på plåten.</li>
+                    </ol>
+                </section>
+                <!--Ett <footer> element används för att förmedla var receptet i det här <article> elementet kommer ifrån.
+                    Ett <p> element används för att ange källan till artikelns recept.
+                    Ett <a> element används i <p> elementet för att skapa en klickbar länk till receptets källa.-->
+                <footer>
+                    <p>Receptet på havrekakor hämtades från <a href="https://www.ica.se/recept/havrekakor-729379/" target="_blank">Ica.se</a>.</p>
+                </footer>
+            </article>
+            <!--Se tidigare <article> element för kommentarer.-->
+            <article id="mandelmusslor">
+                <!--Se tidigare <header> i ett <article> element för kommentarer.-->
+                <header>
+                    <h2>Mandelmusslor</h2>
+                    <p>Klassiska mandelmusslor serveras oftast till påsk eller jul, men de spröda kakorna passar fint året om. Mandelmusslor är mördegskakor med smak av mandel som bakas i veckade formar. Kakorna toppas med lättvispad grädde och valfri sylt, till exempel hjortronsylt, jordgubbssylt eller hallonsylt.</p>
+                    <p>ca 20 kakor</p>
+                </header>
+                <!--Se tidigare <figure> element för kommentarer.-->
+                <figure>
+                    <img src="images/mandelmusslor.jpg" alt="Skal åt mandelmusslor vända upp och ned." width="600" height="431">
+                    <figcaption>Skal åt mandelmusslor. Källa: Pexels</figcaption>
+                </figure>
+                <section>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <h3>Ingredienser</h3>
+                    <ul>
+                        <li>100 g rumsvarmt smör</li>
+                        <li>3/4 dl strösocker</li>
+                        <li>2 finrivna bittermandlar</li>
+                        <li>1 1/2 dl mandelmjöl</li>
+                        <li>2 dl vetemjöl</li>
+                        <li>1 äggvita</li>
+                        <li>Smält smör (till formarna)</li>
+                    </ul>
+                    <!--Ett nytt <p> element används för att förmedla att uppkommande ingredienser tillhör underrubriken "Till servering".-->
+                    <h3>Till servering</h3>
+                    <!--Se tidigare Ingredienslista för kommentarer.-->
+                    <ul>
+                        <li>Jordgubbs-, hallon- eller hjortronsylt</li>
+                        <li>Lättvispad grädde</li>
+                    </ul>
+                    <!--Se tidigare Instruktionslista för kommentarer.-->
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Nyp ihop smör, socker, bittermandel, mandelmjöl, vetemjöl och äggvita till en fin deg. Låt vila i kylen i minst en timme.</li>
+                        <li>Sätt ugnen på 200 °C</li>
+                        <li>Dela degen i 20 bitar. Pensla 20 formar med veckade kanter (för 20 st) med smält smör.</li>
+                        <li>Tryck ut degbitarna i formarna. Grädda i mitten av ugnen 10-12 minuter. Låt svalna lite och knacka försiktigt ur formarna när de fortfarande är varma. Låt svalna.</li>
+                        <li>Till servering: Servera med sylt och lättvispad grädde.</li>
+                    </ol>
+                </section>
+                <!--Se tidigare <footer> element för kommentarer.-->
+                <footer>
+                    <p>Receptet på mandelmusslor hämtades från <a href="https://www.ica.se/recept/mandelmusslor-726691/" target="_blank">Ica.se</a>.</p>
+                </footer>
+            </article>
+        </main>
+        <!--<footer> elementet används för att informera om användningen av AI genererat material på sidan samt skapa en klickbar länk till toppen av sidan.
+            Ett <p> element används för att skapa en text som informerar om användningen av AI genererat material på sidan.
+            Ett <a> element används för att användaren enkelt ska kunna hitta var det AI-genererade materialet slutar vara inkluderat på sidan.
+            Ytterligare ett <p> element används för att skapa synlig text åt länken till sidans topp.
+            Ett <a> element används för att skapa länken med hjälp av href-attributet och id:t som anger var på sidan länken ska leda.-->
+        <footer>
+            <p>Samtliga texter, recept inkluderade, innan <a href="#havrekakor">havrekakor</a> innehåller textmaterial från ChatGPT.</p>
+            <p><a href="#topp">Tillbaka till toppen</a></p> 
+        </footer>
+    </body>
+</html>
